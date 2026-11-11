@@ -1,6 +1,9 @@
 data
 
+.venv
 .ipynb_checkpoints
 .mypy_cache
+
+*.pickle
 
 
